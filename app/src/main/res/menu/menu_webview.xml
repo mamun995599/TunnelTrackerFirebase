@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_refresh"
+        android:title="Refresh"
+        android:icon="@android:drawable/ic_menu_rotate"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_back"
+        android:title="← Back"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_forward"
+        android:title="→ Forward"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_home"
+        android:title="⌂ Home"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_show_url_bar"
+        android:title="Show URL Bar"
+        android:checkable="true"
+        android:checked="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_desktop_mode"
+        android:title="Desktop Mode"
+        android:checkable="true"
+        android:checked="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_local_network_mode"
+        android:title="Local Network Mode"
+        android:checkable="true"
+        android:checked="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_copy_url"
+        android:title="Copy URL"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_open_browser"
+        android:title="Open in Browser"
+        app:showAsAction="never" />
+
+</menu>
